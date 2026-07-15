@@ -19,7 +19,7 @@ function toggleColor1() {
 function checkSameColor() {
   const div1 = document.getElementById("myDIV");
   const div2 = document.getElementById("myDIV1");
-
+debugger
   if (div1.style.backgroundColor === div2.style.backgroundColor) {
     div1.style.backgroundColor = "white";
     div2.style.backgroundColor = "white";
